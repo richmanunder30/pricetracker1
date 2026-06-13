@@ -1,0 +1,6 @@
+{
+  "name": "CryptoTracker",
+  "description": "A simple cryptocurrency price tracker using CoinMarketCap API.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
